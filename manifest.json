@@ -1,0 +1,17 @@
+{
+  "name": "А що якщо",
+  "short_name": "А що якщо",
+  "description": "Прогноз звички: що станеться, якщо робити щось щодня протягом місяця",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EAEAE7",
+  "theme_color": "#EAEAE7",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
